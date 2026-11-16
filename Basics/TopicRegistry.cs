@@ -1,5 +1,6 @@
 using Basics.Block1;
 using Basics.Block2;
+using Basics.Block12;
 using Basics.Checkpoints;
 
 namespace Basics;
@@ -39,9 +40,11 @@ public static class TopicRegistry
         // Блок 2: ООП
         ("2.1", "Инкапсуляция, наследование, полиморфизм", OopPrinciples.Run),
         ("2.2", "Абстрактный класс против интерфейса", AbstractVsInterface.Run),
+        // Блок 12: Данные и БД (вне очереди)
+        ("12.1", "Реляционная модель и SQL", RelationalModel.Run),
 
         // Последняя строка — то, что запускается БЕЗ аргумента (dotnet run --project Basics).
         // Повтор записи намеренный: сюда ставится текущая работа. Не дубль, не удалять.
-        ("2.2", "Абстрактный класс против интерфейса", AbstractVsInterface.Run),
+        ("12.1", "Реляционная модель и SQL", RelationalModel.Run),
     ];
 }
