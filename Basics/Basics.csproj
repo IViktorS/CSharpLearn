@@ -10,6 +10,8 @@
   <ItemGroup>
     <!-- Блок 12: SQLite в памяти для задач по SQL. Версия 10 — как EF Core в рабочем проекте. -->
     <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.11" />
+    <!-- Блок 12, с темы 12.4: EF Core поверх того же SQLite. -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.11" />
   </ItemGroup>
 
 </Project>

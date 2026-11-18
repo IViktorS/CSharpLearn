@@ -12,6 +12,12 @@ public sealed class SqlConsole : IDisposable
     /// <summary>Открытое подключение к базе в памяти.</summary>
     private readonly SqliteConnection _db;
 
+    /// <summary>
+    /// Подключение к этой базе. С темы 12.4 его отдают EF Core, чтобы EF и Show
+    /// работали с одной и той же базой в памяти.
+    /// </summary>
+    public SqliteConnection Connection => _db;
+
     /// <summary>Создаёт пустую базу в памяти.</summary>
     public SqlConsole()
     {

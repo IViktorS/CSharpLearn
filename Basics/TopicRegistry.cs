@@ -42,9 +42,10 @@ public static class TopicRegistry
         ("2.2", "Абстрактный класс против интерфейса", AbstractVsInterface.Run),
         // Блок 12: Данные и БД (вне очереди)
         ("12.1", "Реляционная модель и SQL", RelationalModel.Run),
+        ("12.4", "EF Core: DbContext и модель", DbContextModel.Run),
 
         // Последняя строка — то, что запускается БЕЗ аргумента (dotnet run --project Basics).
         // Повтор записи намеренный: сюда ставится текущая работа. Не дубль, не удалять.
-        ("12.1", "Реляционная модель и SQL", RelationalModel.Run),
+        ("12.4", "EF Core: DbContext и модель", DbContextModel.Run),
     ];
 }
