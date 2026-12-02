@@ -14,6 +14,7 @@ public static class TopicRegistry
         ("R1", "🔁 Контрольная точка 1 (темы 1.1–1.13)", Checkpoint1.Run),
         ("Q1", "🔁 Разбор очереди повторения №1", QueueReview1.Run),
         ("Q2", "🔁 Разбор очереди повторения №2", QueueReview2.Run),
+        ("Q3", "🔁 Разбор очереди повторения №3", QueueReview3.Run),
         ("R2", "🔁 Контрольная точка 2 (темы 1.14–1.20)", Checkpoint2.Run),
 
         // Блок 1: Основы C#
@@ -46,6 +47,6 @@ public static class TopicRegistry
 
         // Последняя строка — то, что запускается БЕЗ аргумента (dotnet run --project Basics).
         // Повтор записи намеренный: сюда ставится текущая работа. Не дубль, не удалять.
-        ("12.4", "EF Core: DbContext и модель", DbContextModel.Run),
+        ("Q3", "🔁 Разбор очереди повторения №3", QueueReview3.Run),
     ];
 }
