@@ -45,10 +45,11 @@ public static class TopicRegistry
         ("12.1", "Реляционная модель и SQL", RelationalModel.Run),
         ("12.4", "EF Core: DbContext и модель", DbContextModel.Run),
 
+        ("12.6", "EF Core: миграции схемы", MigrationBasics.Run),
         ("12.7", "EF Core: связи", Relationships.Run),
 
         // Последняя строка — то, что запускается БЕЗ аргумента (dotnet run --project Basics).
         // Повтор записи намеренный: сюда ставится текущая работа. Не дубль, не удалять.
-        ("12.7", "EF Core: связи", Relationships.Run),
+        ("12.6", "EF Core: миграции схемы", MigrationBasics.Run),
     ];
 }
