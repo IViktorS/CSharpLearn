@@ -47,9 +47,10 @@ public static class TopicRegistry
 
         ("12.6", "EF Core: миграции схемы", MigrationBasics.Run),
         ("12.7", "EF Core: связи", Relationships.Run),
+        ("12.8", "EF Core: наследование в таблицах", TablePerHierarchy.Run),
 
         // Последняя строка — то, что запускается БЕЗ аргумента (dotnet run --project Basics).
         // Повтор записи намеренный: сюда ставится текущая работа. Не дубль, не удалять.
-        ("12.6", "EF Core: миграции схемы", MigrationBasics.Run),
+        ("12.8", "EF Core: наследование в таблицах", TablePerHierarchy.Run),
     ];
 }
